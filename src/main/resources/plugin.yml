@@ -1,0 +1,31 @@
+name: PengoVault
+version: '1.0.2-SNAPSHOT'
+main: top.kiralyoil.pengovault.PengoVault
+api-version: '1.21.11'
+description: A basic economy plugin with native Paper support and Vault integration.
+authors: [cmiamoe]
+depend: [Vault]
+load: STARTUP
+
+commands:
+  bal:
+    description: Check your balance
+    usage: /bal
+    aliases: [balance, money]
+  baltop:
+    description: Show top balances
+    usage: /baltop
+    aliases: [topmoney, ecoleaders]
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  padmin:
+    description: Admin commands for economy
+    usage: /padmin <give|take> <player> <amount>
+    permission: pengovault.admin
+    aliases: [pengoadmin, ecoadmin]
+
+permissions:
+  pengovault.admin:
+    description: Allows access to admin commands
+    default: op
